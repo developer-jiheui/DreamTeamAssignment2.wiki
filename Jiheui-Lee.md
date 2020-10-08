@@ -1,6 +1,6 @@
 Welcome to the DreamTeamAssignment2/Jiheui Lee wiki!
 
-![]([[https://github.com/developer-jiheui/DreamTeamAssignment2/blob/main/git_images/assignment2_screen_3.png]])
+[[https://github.com/developer-jiheui/DreamTeamAssignment2/blob/main/git_images/assignment2_screen_3.png]]
 
 1. What was the most challenging part of this assignment?
    evaluating the features and iteration for the group project and add into repository

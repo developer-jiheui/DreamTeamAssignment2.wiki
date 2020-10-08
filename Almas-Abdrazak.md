@@ -1,0 +1,5 @@
+![Almas Abdrazak](https://raw.githubusercontent.com/developer-jiheui/DreamTeamAssignment2/main/git_images/assignment2_screen_1.png)
+
+1. What was the most challenging part of this assignment? Communication with team
+2. In your opinion what was the most valuable part of this assignment? I don't like git flow that we use for assignment , but for other team members it was a valuable lesson on what gitflow is 
+3. What about this assignment would you change for the next section? Firstly, I am not happy that it doesn't contain instruction on how to submit our assignment, in the beginning it said that we need to add git link to comments, and right before the class we got notification that we also have to submit file. Secondly, I am not happy that our team got an access to assignment three days later. Lastly, I don't want to include generated java docs to our repo because it doesn't make any sense , it makes our repo more heavier and we have to keep in mind that before pushing we have to generate docs again and again . I hope all those factors will be eliminated by our professor in future 
